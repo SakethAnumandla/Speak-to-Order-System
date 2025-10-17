@@ -1,0 +1,4 @@
+env_template.txt/
+venv/
+__pycache__/
+MANUAL_ENV_SETUP.md/
