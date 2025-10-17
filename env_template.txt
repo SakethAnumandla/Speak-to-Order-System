@@ -1,0 +1,39 @@
+# Copy this file to .env and update with your actual values
+
+# OpenAI API Configuration
+OPENAI_API_KEY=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
+
+# AI Agent Configuration
+AGENT_MODEL=gpt-4o-mini
+AGENT_TEMP=0.3
+RULE_ENGINE_ONLY=false
+
+# Server Configuration
+AGENT_FLASK_PORT=5002
+AGENT_NODE_BASE=http://localhost:3001
+
+# Session Configuration
+CHAT_HISTORY_FILE=chat_history.json
+USER_CONTEXT_FILE=user_context.json
+MAX_HISTORY_TURNS=40
+
+# MongoDB Configuration (Placeholders - Do NOT connect yet)
+MONGODB_ENABLED=false
+MONGODB_HOST=mongodb://localhost:27017
+MONGODB_DATABASE=voice_order_system
+MONGODB_COLLECTION_ORDERS=orders
+MONGODB_COLLECTION_USERS=users
+MONGODB_COLLECTION_PRODUCTS=products
+MONGODB_COLLECTION_CHAT_HISTORY=chat_history
+
+# Language Configuration
+DEFAULT_LANGUAGE=en
+SUPPORTED_LANGUAGES=en,hi,te,ta,kn,ml,bn,gu,mr,pa
+ENABLE_TRANSLATION=true
+ENABLE_WHISPER=true
+
+# Voice Configuration
+TTS_ENABLED=true
+STT_ENABLED=true
+VOICE_LANGUAGE=en-IN
+

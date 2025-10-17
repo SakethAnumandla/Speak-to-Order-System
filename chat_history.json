@@ -1,0 +1,1508 @@
+{
+  "test_user": [
+    {
+      "role": "user",
+      "content": "add two burgers and a coke"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 2 x Chicken Burger, 1 x Coca-Cola to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Chicken Burger",
+          "quantity": 2,
+          "customization": ""
+        },
+        {
+          "product": "Coca-Cola",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I want a pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "neo",
+      "content": "Hello! I'm your AI assistant. I can help you order pizzas, burgers, fries, and drinks. What would you like today?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need a pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "checkout my order"
+    },
+    {
+      "role": "neo",
+      "content": "Great! I'll process your order now. Your total is ready for checkout. Would you like to proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "proceed to payment"
+    },
+    {
+      "role": "neo",
+      "content": "Perfect! Your order has been successfully placed! 🎉\n\n📋 Order Number: ORD-53157\n⏰ Estimated Delivery: 10-15 minutes\n\nThank you for choosing our restaurant! Your order is being prepared and will be ready soon.",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "yes proceed"
+    },
+    {
+      "role": "neo",
+      "content": "Perfect! Your order has been successfully placed! 🎉\n\n📋 Order Number: ORD-40168\n⏰ Estimated Delivery: 10-15 minutes\n\nThank you for choosing our restaurant! Your order is being prepared and will be ready soon.",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need chicken burger"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheeseburger to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheeseburger",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I need pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "checkout my order"
+    },
+    {
+      "role": "neo",
+      "content": "Perfect! Your order has been successfully placed! 🎉\n\n📋 Order Number: ORD-20244\n⏰ Estimated Delivery: 10-15 minutes\n\nThank you for choosing our restaurant! Your order is being prepared and will be ready soon.",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "checkout my order"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "checkout my order"
+    },
+    {
+      "role": "neo",
+      "content": "Great! I'll process your order now. Your total is ready for checkout. Would you like to proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "yes proceed with payment"
+    },
+    {
+      "role": "neo",
+      "content": "Perfect! Your order has been successfully placed! 🎉\n\n📋 Order Number: ORD-91118\n⏰ Estimated Delivery: 10-15 minutes\n\nThank you for choosing our restaurant! Your order is being prepared and will be ready soon.",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I need pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I need burger"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheeseburger to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheeseburger",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "checkout my order"
+    },
+    {
+      "role": "neo",
+      "content": "Great! I'll process your order now. Your total is ready for checkout. Would you like to proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "yes proceed with payment"
+    },
+    {
+      "role": "neo",
+      "content": "Perfect! Your order has been successfully placed! 🎉\n\n📋 Order Number: ORD-61026\n⏰ Estimated Delivery: 10-15 minutes\n\nThank you for choosing our restaurant! Your order is being prepared and will be ready soon.",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "checkout"
+    },
+    {
+      "role": "neo",
+      "content": "🛒 **Payment Gateway** - Order #ORD-16311\n\n💰 **Bill Summary:**\n• Subtotal: $24.99\n• Tax (8.5%): $2.12\n• Delivery Fee: $3.99\n• **Total: $31.10**\n\n🎫 **Available Coupons:**\n• WELCOME10 - 10% off (Save $3.11)\n• FREEDEL - Free delivery (Save $3.99)\n• FIRST20 - 20% off first order (Save $6.22)\n\n💳 **Payment Methods:**\n• Credit/Debit Card\n• PayPal\n• Apple Pay\n• Google Pay\n\nWould you like to apply a coupon or proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "freedel"
+    },
+    {
+      "role": "neo",
+      "content": "🎫 **Coupon Applied Successfully!**\n\n💰 **Updated Bill:**\n• Subtotal: $24.99\n• Tax (8.5%): $2.12\n• Delivery Fee: $0.00 (FREE with FREEDEL)\n• Coupon Discount: -$3.99\n• **Total: $23.12**\n\n💳 **Ready to Pay:**\n• Credit/Debit Card\n• PayPal\n• Apple Pay\n• Google Pay\n\nSay \"confirm payment\" to complete your order!",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "confirm payment"
+    },
+    {
+      "role": "neo",
+      "content": "🛒 **Payment Gateway** - Order #ORD-63002\n\n💰 **Bill Summary:**\n• Subtotal: $24.99\n• Tax (8.5%): $2.12\n• Delivery Fee: $3.99\n• **Total: $31.10**\n\n🎫 **Available Coupons:**\n• WELCOME10 - 10% off (Save $3.11)\n• FREEDEL - Free delivery (Save $3.99)\n• FIRST20 - 20% off first order (Save $6.22)\n\n💳 **Payment Methods:**\n• Credit/Debit Card\n• PayPal\n• Apple Pay\n• Google Pay\n\nWould you like to apply a coupon or proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "confirm payment"
+    },
+    {
+      "role": "neo",
+      "content": "💳 **Payment Processing...**\n\n✅ **Payment Successful!**\n\n🎉 **Order Confirmed!**\n📋 Order Number: ORD-76952\n⏰ Estimated Delivery: 10-15 minutes\n📍 Tracking: Available in app\n\nThank you for choosing our restaurant! Your order is being prepared and will be ready soon.",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I need burger"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheeseburger to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheeseburger",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "checkout"
+    },
+    {
+      "role": "neo",
+      "content": "🛒 **Payment Gateway** - Order #ORD-10591\n\n💰 **Bill Summary:**\n• Subtotal: $24.99\n• Tax (8.5%): $2.12\n• Delivery Fee: $3.99\n• **Total: $31.10**\n\n🎫 **Available Coupons:**\n• WELCOME10 - 10% off (Save $3.11)\n• FREEDEL - Free delivery (Save $3.99)\n• FIRST20 - 20% off first order (Save $6.22)\n\n💳 **Payment Methods:**\n• Credit/Debit Card\n• PayPal\n• Apple Pay\n• Google Pay\n\nWould you like to apply a coupon or proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "freedel"
+    },
+    {
+      "role": "neo",
+      "content": "🎫 **Coupon Applied Successfully!**\n\n💰 **Updated Bill:**\n• Subtotal: $24.99\n• Tax (8.5%): $2.12\n• Delivery Fee: $0.00 (FREE with FREEDEL)\n• Coupon Discount: -$3.99\n• **Total: $23.12**\n\n💳 **Ready to Pay:**\n• Credit/Debit Card\n• PayPal\n• Apple Pay\n• Google Pay\n\nSay \"confirm payment\" to complete your order!",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "confirm payment"
+    },
+    {
+      "role": "neo",
+      "content": "💳 **Payment Processing...**\n\n✅ **Payment Successful!**\n\n🎉 **Order Confirmed!**\n📋 Order Number: ORD-24236\n⏰ Estimated Delivery: 10-15 minutes\n📍 Tracking: Available in app\n\nThank you for choosing our restaurant! Your order is being prepared and will be ready soon.",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "neo",
+      "content": "Hello! I'm your AI assistant. I can help you order pizzas, burgers, fries, and drinks. What would you like today?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "checkout"
+    },
+    {
+      "role": "neo",
+      "content": "🛒 **Payment Gateway** - Order #ORD-91060\n\n💰 **Bill Summary:**\n• Subtotal: $24.99\n• Tax (8.5%): $2.12\n• Delivery Fee: $3.99\n• **Total: $31.10**\n\n🎫 **Available Coupons:**\n• WELCOME10 - 10% off (Save $3.11)\n• FREEDEL - Free delivery (Save $3.99)\n• FIRST20 - 20% off first order (Save $6.22)\n\n💳 **Payment Methods:**\n• Credit/Debit Card\n• PayPal\n• Apple Pay\n• Google Pay\n\nWould you like to apply a coupon or proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "neo",
+      "content": "Hello! I'm your AI assistant. I can help you order pizzas, burgers, fries, and drinks. What would you like today?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "neo",
+      "content": "Hello! I'm your AI assistant. I can help you order pizzas, burgers, fries, and drinks. What would you like today?",
+      "raw_items": []
+    }
+  ],
+  "user_1755242196198": [
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    }
+  ],
+  "user_1755245772595": [
+    {
+      "role": "user",
+      "content": "I need Pizza in burger"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Chicken Burger, 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Chicken Burger",
+          "quantity": 1,
+          "customization": ""
+        },
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    }
+  ],
+  "user_1755247530022": [
+    {
+      "role": "user",
+      "content": "I need a pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Add a burger and fries to my order"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Chicken Burger, 1 x French Fries to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Chicken Burger",
+          "quantity": 1,
+          "customization": ""
+        },
+        {
+          "product": "French Fries",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "check out the order"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    }
+  ],
+  "user_1755249075586": [
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I also need coke"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Coca-Cola to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Coca-Cola",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I also need coke"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Coca-Cola to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Coca-Cola",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I also need coke"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Coca-Cola to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Coca-Cola",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I also need coke"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Coca-Cola to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Coca-Cola",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Checkout my order"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "Checkout my order"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    }
+  ],
+  "user_1755249953905": [
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "neo",
+      "content": "Hello! I'm your AI assistant. I can help you order pizzas, burgers, fries, and drinks. What would you like today?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    }
+  ],
+  "user_1755249999898": [
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "neo",
+      "content": "Hello! I'm your AI assistant. I can help you order pizzas, burgers, fries, and drinks. What would you like today?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need a pizza and burger"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza, 1 x Cheeseburger to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        },
+        {
+          "product": "Cheeseburger",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I also need one coke"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Coca-Cola to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Coca-Cola",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "check out my order"
+    },
+    {
+      "role": "neo",
+      "content": "Great! I'll process your order now. Your total is ready for checkout. Would you like to proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "yes yes"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "check out my order"
+    },
+    {
+      "role": "neo",
+      "content": "Great! I'll process your order now. Your total is ready for checkout. Would you like to proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "yes proceed to the payment"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    }
+  ],
+  "user_1755250639082": [
+    {
+      "role": "user",
+      "content": "speech recognition is already running please wait a moment and try again"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    }
+  ],
+  "user_1755255927594": [
+    {
+      "role": "user",
+      "content": "I need chicken burger"
+    },
+    {
+      "role": "neo",
+      "content": "Hello! I'm your AI assistant. I can help you order pizzas, burgers, fries, and drinks. What would you like today?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need chicken burger"
+    },
+    {
+      "role": "neo",
+      "content": "Hello! I'm your AI assistant. I can help you order pizzas, burgers, fries, and drinks. What would you like today?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need chicken burger"
+    },
+    {
+      "role": "neo",
+      "content": "Hello! I'm your AI assistant. I can help you order pizzas, burgers, fries, and drinks. What would you like today?",
+      "raw_items": []
+    }
+  ],
+  "user_1755256297768": [
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I need burger"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheeseburger to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheeseburger",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I need to Coke"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Coca-Cola to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Coca-Cola",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "check out the order"
+    },
+    {
+      "role": "neo",
+      "content": "Perfect! Your order has been successfully placed! 🎉\n\n📋 Order Number: ORD-29727\n⏰ Estimated Delivery: 10-15 minutes\n\nThank you for choosing our restaurant! Your order is being prepared and will be ready soon.",
+      "raw_items": []
+    }
+  ],
+  "user_1755256613005": [
+    {
+      "role": "user",
+      "content": "I need"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need chicken pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "check my cart"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "check out my order"
+    },
+    {
+      "role": "neo",
+      "content": "Great! I'll process your order now. Your total is ready for checkout. Would you like to proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "yes proceed"
+    },
+    {
+      "role": "neo",
+      "content": "Perfect! Your order has been successfully placed! 🎉\n\n📋 Order Number: ORD-31403\n⏰ Estimated Delivery: 10-15 minutes\n\nThank you for choosing our restaurant! Your order is being prepared and will be ready soon.",
+      "raw_items": []
+    }
+  ],
+  "user_1755257489787": [
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "and also"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "and also add three coats"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "add 3 Coca-Cola"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 3 x Coca-Cola to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Coca-Cola",
+          "quantity": 3,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "check out the order"
+    },
+    {
+      "role": "neo",
+      "content": "🛒 **Payment Gateway** - Order #ORD-75580\n\n💰 **Bill Summary:**\n• Subtotal: $24.99\n• Tax (8.5%): $2.12\n• Delivery Fee: $3.99\n• **Total: $31.10**\n\n🎫 **Available Coupons:**\n• WELCOME10 - 10% off (Save $3.11)\n• FREEDEL - Free delivery (Save $3.99)\n• FIRST20 - 20% off first order (Save $6.22)\n\n💳 **Payment Methods:**\n• Credit/Debit Card\n• PayPal\n• Apple Pay\n• Google Pay\n\nWould you like to apply a coupon or proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "you can still see the text responses"
+    },
+    {
+      "role": "neo",
+      "content": "I can help with pizzas, burgers, fries, and Coca-Cola. What would you like to order?",
+      "raw_items": []
+    }
+  ],
+  "user_1755259082017": [
+    {
+      "role": "user",
+      "content": "I want pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "check out the order"
+    },
+    {
+      "role": "neo",
+      "content": "🛒 **Payment Gateway** - Order #ORD-23506\n\n💰 **Bill Summary:**\n• Subtotal: $24.99\n• Tax (8.5%): $2.12\n• Delivery Fee: $3.99\n• **Total: $31.10**\n\n🎫 **Available Coupons:**\n• WELCOME10 - 10% off (Save $3.11)\n• FREEDEL - Free delivery (Save $3.99)\n• FIRST20 - 20% off first order (Save $6.22)\n\n💳 **Payment Methods:**\n• Credit/Debit Card\n• PayPal\n• Apple Pay\n• Google Pay\n\nWould you like to apply a coupon or proceed with payment?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    }
+  ],
+  "user_1755259485914": [
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I need pizza and burger"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza, 1 x Cheeseburger to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        },
+        {
+          "product": "Cheeseburger",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I need Coke also"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Coca-Cola to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Coca-Cola",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "also add to French fries"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x French Fries to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "French Fries",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    }
+  ],
+  "user_1755261648514": [
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    }
+  ],
+  "user_1755262749646": [
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    }
+  ],
+  "user_1755262947109": [
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    }
+  ],
+  "user_1755280839700": [
+    {
+      "role": "user",
+      "content": "I want pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    }
+  ],
+  "user_1755281201110": [
+    {
+      "role": "user",
+      "content": "I want pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    }
+  ],
+  "user_1755331209033": [
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "neo",
+      "content": "Hello! I'm your AI assistant. I can help you order pizzas, burgers, fries, and drinks. What would you like today?",
+      "raw_items": []
+    },
+    {
+      "role": "user",
+      "content": "hello I need Pizza"
+    },
+    {
+      "role": "neo",
+      "content": "Got it! I've added 1 x Cheese Pizza to your order. Would you like anything else?",
+      "raw_items": [
+        {
+          "product": "Cheese Pizza",
+          "quantity": 1,
+          "customization": ""
+        }
+      ]
+    }
+  ],
+  "user_1760537449107": [
+    {
+      "role": "user",
+      "content": "hello",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "Hi there! How can I help you today?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "I need a pizza",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "What style of pizza do you want?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "bbq",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "How many BBQ pizzas do you want?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "1",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "Any customizations for your BBQ pizza?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "no",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "Adding 1 Custom Pizza, style: BBQ.",
+      "raw_items": [
+        {
+          "product": "Custom Pizza",
+          "quantity": 1,
+          "customization": "style: BBQ"
+        }
+      ],
+      "language": "en"
+    }
+  ],
+  "user_1760537808469": [
+    {
+      "role": "user",
+      "content": "I need to chicken cheese pizza",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "What style do you prefer for the pizza?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "I need to chicken cheese burger",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "How many chicken cheese burgers would you like?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "23",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "I'll add 23 chicken cheese burgers to your cart.",
+      "raw_items": [
+        {
+          "product": "Custom Pizza",
+          "quantity": 23,
+          "customization": "style: chicken cheese burger"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "hello namaste",
+      "language": "te"
+    },
+    {
+      "role": "neo",
+      "content": "హలో! ఈ రోజు నేను మీకు ఎలా సహాయం చేయగలను?",
+      "raw_items": [],
+      "language": "te"
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "language": "te"
+    },
+    {
+      "role": "neo",
+      "content": "హాయ్! ఈ రోజు నేను మీకు ఎలా సహాయం చేయగలను?",
+      "raw_items": [],
+      "language": "te"
+    },
+    {
+      "role": "user",
+      "content": "Gudda",
+      "language": "te"
+    },
+    {
+      "role": "neo",
+      "content": "మీరు ఏమి ఆర్డర్ చేయాలనుకుంటున్నారు?",
+      "raw_items": [],
+      "language": "te"
+    },
+    {
+      "role": "user",
+      "content": "Mera email",
+      "language": "te"
+    },
+    {
+      "role": "neo",
+      "content": "క్షమించండి, నేను ఇమెయిల్‌ను.",
+      "raw_items": [],
+      "language": "te"
+    }
+  ],
+  "user_1760597844300": [
+    {
+      "role": "user",
+      "content": "the project",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "Could you clarify what you mean by \"the project\"?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "miss Neo Bistro",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "Are you looking for the menu or something else?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "Hi there! How can I assist you today?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "qawwali",
+      "language": "te"
+    },
+    {
+      "role": "neo",
+      "content": "మీరు నిర్దిష్ట వంటకం లేదా పానీయం పట్ల ఆసక్తి కలిగి ఉన్నారా?",
+      "raw_items": [],
+      "language": "te"
+    }
+  ],
+  "user_1760597997396": [
+    {
+      "role": "user",
+      "content": "like",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "What would you like to order?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "confirmation details",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "clarify what details you need.",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "I want to chicken cheese burgers",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "How many chicken cheese burgers?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "to",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "specify the quantity.",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "2",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "Any customizations for the chicken cheese burgers?",
+      "raw_items": [
+        {
+          "product": "Chicken Cheese Burger",
+          "quantity": 2,
+          "customization": ""
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "API charging API",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "clarify your request.",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "no",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "What would you like to order?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "no",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "Let me know if you need anything.",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "even that this thing is there",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "clarify your request.",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "API",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "What do you need about the API?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "Nokia",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "What would you like to order?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "order details add remove items from The Carter which progress orders generators cancel orders",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "specify what to add or remove.",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "confirm order quotation",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "provide order details.",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "understood",
+      "language": "en"
+    },
+    {
+      "role": "neo",
+      "content": "What would you like to order?",
+      "raw_items": [],
+      "language": "en"
+    },
+    {
+      "role": "user",
+      "content": "next only",
+      "language": "te"
+    },
+    {
+      "role": "neo",
+      "content": "దయచేసి మీ అభ్యర్థనను స్పష్టం చేయండి.",
+      "raw_items": [],
+      "language": "te"
+    }
+  ]
+}
